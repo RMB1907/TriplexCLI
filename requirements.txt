@@ -1,0 +1,6 @@
+tensorflow==2.18.0
+biopython==1.85
+numpy==2.0.2
+matplotlib==3.10.8
+pandas==3.0.0
+scikit-learn==1.6.1

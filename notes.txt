@@ -1,0 +1,10 @@
+TriplexCLI (TriplexCL Interface) 
+
+git clone https://github.com/RMB1907/TriplexCLI.git 
+
+python -m venv .venv
+.venv\Scripts\activate
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+
+python main.py --input C:\Users\Renee\Downloads\sample.fasta --type RNA --output C:\Users\Renee\Downloads\result
